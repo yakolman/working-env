@@ -45,6 +45,8 @@ typings/
 # Optional npm cache directory
 .npm
 
+.ds_store
+
 # Optional eslint cache
 .eslintcache
 
